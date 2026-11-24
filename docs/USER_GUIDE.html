@@ -1,0 +1,388 @@
+<!doctype html>
+<html data-doc-style="field-notes" lang="en" data-app="geometry" data-view="docs">
+<head><script src="../family/scientific-palette.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading precision maps and covariance ellipses · TCP Geometry offline guide</title>
+<link rel="stylesheet" href="../assets/fonts/typefaces.css">
+<link rel="stylesheet" href="../src/user_guide.css">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/favicons/mark.svg" data-family-emblem="../assets/favicons/mark">
+<script type="text/plain" id="third-party-license-text">Fonts are (c) Bitstream (see below). DejaVu changes are in public domain.
+Glyphs imported from Arev fonts are (c) Tavmjong Bah (see below)
+
+Bitstream Vera Fonts Copyright
+------------------------------
+
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is
+a trademark of Bitstream, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the fonts accompanying this license ("Fonts") and associated
+documentation files (the "Font Software"), to reproduce and distribute the
+Font Software, including without limitation the rights to use, copy, merge,
+publish, distribute, and/or sell copies of the Font Software, and to permit
+persons to whom the Font Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright and trademark notices and this permission notice shall
+be included in all copies of one or more of the Font Software typefaces.
+
+The Font Software may be modified, altered, or added to, and in particular
+the designs of glyphs or characters in the Fonts may be modified and
+additional glyphs or characters may be added to the Fonts, only if the fonts
+are renamed to names not containing either the words "Bitstream" or the word
+"Vera".
+
+This License becomes null and void to the extent applicable to Fonts or Font
+Software that has been modified and is distributed under the "Bitstream
+Vera" names.
+
+The Font Software may be sold as part of a larger software package but no
+copy of one or more of the Font Software typefaces may be sold by itself.
+
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,
+TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME
+FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING
+ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE
+FONT SOFTWARE.
+
+Except as contained in this notice, the names of Gnome, the Gnome
+Foundation, and Bitstream Inc., shall not be used in advertising or
+otherwise to promote the sale, use or other dealings in this Font Software
+without prior written authorization from the Gnome Foundation or Bitstream
+Inc., respectively. For further information, contact: fonts at gnome dot
+org. 
+
+Arev Fonts Copyright
+------------------------------
+
+Copyright (c) 2006 by Tavmjong Bah. All Rights Reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the fonts accompanying this license ("Fonts") and
+associated documentation files (the "Font Software"), to reproduce
+and distribute the modifications to the Bitstream Vera Font Software,
+including without limitation the rights to use, copy, merge, publish,
+distribute, and/or sell copies of the Font Software, and to permit
+persons to whom the Font Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright and trademark notices and this permission notice
+shall be included in all copies of one or more of the Font Software
+typefaces.
+
+The Font Software may be modified, altered, or added to, and in
+particular the designs of glyphs or characters in the Fonts may be
+modified and additional glyphs or characters may be added to the
+Fonts, only if the fonts are renamed to names not containing either
+the words "Tavmjong Bah" or the word "Arev".
+
+This License becomes null and void to the extent applicable to Fonts
+or Font Software that has been modified and is distributed under the 
+"Tavmjong Bah Arev" names.
+
+The Font Software may be sold as part of a larger software package but
+no copy of one or more of the Font Software typefaces may be sold by
+itself.
+
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL
+TAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Except as contained in this notice, the name of Tavmjong Bah shall not
+be used in advertising or otherwise to promote the sale, use or other
+dealings in this Font Software without prior written authorization
+from Tavmjong Bah. For further information, contact: tavmjong @ free
+. fr.
+
+$Id: LICENSE 2133 2007-11-28 02:46:28Z lechimp $
+
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: DejaVu fonts
+Upstream-Author: Stepan Roh <src@users.sourceforge.net> (original author),
+                  see /usr/share/doc/fonts-dejavu-core/AUTHORS for full list
+Source: https://dejavu-fonts.github.io/
+
+Files: *
+Copyright: Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. 
+ Bitstream Vera is a trademark of Bitstream, Inc.
+ DejaVu changes are in public domain.
+License: bitstream-vera
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of the fonts accompanying this license ("Fonts") and associated
+ documentation files (the "Font Software"), to reproduce and distribute the
+ Font Software, including without limitation the rights to use, copy, merge,
+ publish, distribute, and/or sell copies of the Font Software, and to permit
+ persons to whom the Font Software is furnished to do so, subject to the
+ following conditions:
+ .
+ The above copyright and trademark notices and this permission notice shall
+ be included in all copies of one or more of the Font Software typefaces.
+ .
+ The Font Software may be modified, altered, or added to, and in particular
+ the designs of glyphs or characters in the Fonts may be modified and
+ additional glyphs or characters may be added to the Fonts, only if the fonts
+ are renamed to names not containing either the words "Bitstream" or the word
+ "Vera".
+ .
+ This License becomes null and void to the extent applicable to Fonts or Font
+ Software that has been modified and is distributed under the "Bitstream
+ Vera" names.
+ .
+ The Font Software may be sold as part of a larger software package but no
+ copy of one or more of the Font Software typefaces may be sold by itself.
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,
+ TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME
+ FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING
+ ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+ THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE
+ FONT SOFTWARE.
+ .
+ Except as contained in this notice, the names of Gnome, the Gnome
+ Foundation, and Bitstream Inc., shall not be used in advertising or
+ otherwise to promote the sale, use or other dealings in this Font Software
+ without prior written authorization from the Gnome Foundation or Bitstream
+ Inc., respectively. For further information, contact: fonts at gnome dot
+ org.
+
+Files: debian/*
+Copyright: (C) 2005-2006 Peter Cernak <pce@users.sourceforge.net> 
+           (C) 2006-2011 Davide Viti <zinosat@tiscali.it>
+           (C) 2011-2013 Christian Perrier <bubulle@debian.org>
+           (C) 2013 Fabian Greffrath <fabian+debian@greffrath.com>
+License: GPL-2+
+ This program is free software; you can redistribute it
+ and/or modify it under the terms of the GNU General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later
+ version.
+ .
+ This program is distributed in the hope that it will be
+ useful, but WITHOUT ANY WARRANTY; without even the implied
+ warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+ PURPOSE.  See the GNU General Public License for more
+ details.
+ .
+ You should have received a copy of the GNU General Public
+ License along with this package; if not, write to the Free
+ Software Foundation, Inc., 51 Franklin St, Fifth Floor,
+ Boston, MA  02110-1301 USA
+ .
+ On Debian systems, the full text of the GNU General Public
+ License version 2 can be found in the file
+ /usr/share/common-licenses/GPL-2'.
+
+
+The MIT License (MIT)
+
+Copyright (c) 2013-2020 Khan Academy and other contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+KaTeX font programs
+
+Copyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)
+Copyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>)
+
+Reserved Font Names as recorded in the embedded font programs:
+KaTeX_AMS
+KaTeX_Caligraphic
+KaTeX_Fraktur
+KaTeX_Main
+KaTeX_Math
+KaTeX_SansSerif
+KaTeX_Script
+KaTeX_Size1
+KaTeX_Size2
+KaTeX_Size3
+KaTeX_Size4
+KaTeX_Typewriter
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</script>
+<link rel="stylesheet" href="../family/family.css">
+<link rel="stylesheet" href="../family/geometry.css">
+<script src="../family/appearance.js"></script>
+
+
+<link rel="stylesheet" href="../family/field-notes.css">
+<link rel="stylesheet" href="../family/interface.css">
+<link rel="stylesheet" href="../family/appearance-switches.css">
+<script defer src="../family/reader.js"></script>
+<link rel="stylesheet" href="../family/field-help.css">
+<script defer src="../family/input-tips.js"></script>
+<script defer src="../family/interface.js"></script>
+<script defer src="../family/field-help.js"></script>
+
+<link rel="stylesheet" href="../family/code-display.css">
+<script defer src="../family/code-display.js"></script>
+</head>
+<body><header data-mast-shell class="geometry-doc-head" data-family-header>
+      <div data-mast-row class="geometry-doc-inner"><a data-mast-brand class="brand-link" data-family-brand href="../start.html" aria-label="MINFLUX TCP Geometry Explorer overview">
+          <img class="app-icon" data-family-emblem src="../assets/favicons/mark.svg" alt="" width="42" height="42">
+
+          <div><span class="family-name">MINFLUX EXPLORER</span><span data-mast-title>MINFLUX TCP Geometry Explorer</span></div>
+        </a><div class="appearance-controls" data-family-themes role="group" aria-label="Appearance">
+  <span class="version-block" data-mast-version><span class="project-name">MINFLUX / TCP GEOMETRY EXPLORER</span><span class="header-note">v0.1.1</span></span>
+  <label><span>Dark mode</span><input type="checkbox" role="switch" data-family-toggle="dark"><span aria-hidden="true"></span></label>
+  <label><span>Color-blind mode</span><input type="checkbox" role="switch" data-family-toggle="cb"><span aria-hidden="true"></span></label>
+</div></div></header>
+<div data-reader-layout><aside data-doc-nav data-reader-index aria-label="Reading navigation">
+<div data-reader-return-box><a href="../interactive/MINFLUX_TCP_geometry_explorer.html#explore">Return to Explorer</a></div>
+
+<div data-reader-rail-search><label for="reader-guide-query">Search this guide</label>
+<input type="search" id="reader-guide-query" placeholder="Search topics and terms" autocomplete="off" aria-describedby="reader-guide-count">
+<output id="reader-guide-count" role="status" aria-live="polite">21 of 21 sections match</output></div>
+<details data-reader-toc open><summary>Contents</summary><nav aria-label="Section links"><a href="#guide-quick-start">Quick start and interface tour</a><a href="#guide-interface-and-visual-layers">Read the field and ellipse panels</a><a href="#guide-parameter-definitions-and-units">Parameters and units</a><a href="#guide-optical-and-conditional-photon-model">Optical profile and photon allocation</a><a href="#guide-background-modes-and-sbr-derivatives">Fixed background and nominal SBR</a><a href="#guide-crb-interpretation-and-directional-isotropy">Interpret the covariance ellipse</a><a href="#guide-exact-zeros-rank-and-rejected-inversions">Read model warnings</a><a href="#guide-photon-count-and-precision">Photon-count example</a><a href="#guide-geometry-editing-and-linked-comparisons">Edit and link two TCPs</a><a href="#guide-difference-and-ratio-interpretation">Compare spatial precision</a><a href="#guide-finite-n-quick-workflow">Run a finite-photon experiment</a><a href="#guide-numerical-mle-algorithm-and-limitations">Interpreting the finite-photon fit</a><a href="#guide-empirical-covariance-mse-and-monte-carlo-uncertainty">Read the finite-photon statistics</a><a href="#guide-stationary-ring-numerical-warning">Recognize the stationary ring</a><a href="#guide-appearance-and-display">Display, layers and keyboard controls</a><a href="#guide-responsiveness-and-numerical-methods">Reading a sampled field</a><a href="#guide-reproduce-an-exported-figure">Save a figure and its measurements</a><a href="#guide-reproduce-finite-photon-figures-and-sensitivity-sweep">Reproduce a comparison</a><a href="#guide-limitations-and-troubleshooting">Model scope and limits</a><a href="#guide-sources-and-provenance">Scientific reference</a><a href="#licenses">Licenses</a></nav></details></aside><article class="wrap" data-doc-content data-doc-page="guide">
+<h1>Offline guide to precision maps and covariance ellipses</h1><p>At each possible emitter position, a target coordinate pattern assigns different probabilities to the exposures. Use the field map to read the resulting precision and the ellipses to find its weakest direction. Then test the prediction against positions fitted from repeated photon counts.</p>
+
+
+
+<section class="reading-section" id="guide-quick-start"><h3>Quick start and interface tour</h3><p>Choose <strong>Open explorer</strong> on <a href="../start.html">the landing page</a>. The default TCP has three outer excitation minima and a fourth at the center. Its diameter is 100 nm, the full doughnut size parameter is 360 nm, and the four gains are equal. With zero background and 100 detected photons, the selected emitter at (9, −8) nm has a mean CRB of <strong>3.46 nm</strong>.</p>
+<p>In <strong>Explore</strong>, A1 colors each possible emitter position by its local bound. A2 shows the two directions of precision as an ellipse. Drag the cross a few nanometres and follow the selected-position inspector. Clicking an empty point places the emitter there. Use <strong>Emitter only</strong> when a probe and the emitter overlap. A focused handle moves 1 nm per arrow key, or 5 nm with Shift.</p>
+<p><strong>Basic</strong> and <strong>Advanced</strong> sit above Experimental settings. Use Basic to change the pattern, diameter or photon count. Advanced adds exact coordinates, probe gains and background controls. Results sit alongside the plots on wide screens. On narrow screens the calculation and model status move above the workspace. The field passes through Preview and Refining before Complete. Hover over an input, a result name or its value for 1.05 seconds to read its explanation. Keyboard focus also opens the tooltip.</p>
+<p>Use <strong>Comparison</strong> to try a second TCP on the same axes. Use <strong>Finite-N Monte Carlo</strong> to fit simulated photon counts and compare the fitted cloud with the predicted ellipse. <strong>Export</strong> saves the figure, its parameters and its data. The title and icon return to the landing page.</p></section>
+<section class="reading-section" id="guide-interface-and-visual-layers"><h3>Read the field and ellipse panels</h3><p>Each cell in <strong>A1</strong> asks what the chosen statistic would be if the emitter were at that position. The numbered circles mark the excitation minima. <strong>A2</strong> draws a covariance ellipse for each sampled position. The highlighted ellipse and cross mark the selected emitter. The Monte Carlo plot instead shows positions fitted to separate photon-count trials.</p><p>The inspector evaluates the cross at its exact coordinates. The linked profile holds its <var>x</var> coordinate fixed and samples 181 positions along <var>y</var>. Mean CRB and normalized CRB use logarithmic vertical axes. Isotropy and log<sub>10</sub> condition use linear axes. A gap marks an unavailable value. A narrow singularity may lie between samples.</p><p><strong>Context</strong> starts at ±90 nm and expands to include the pattern. <strong>Fit TCP &amp; emitter</strong> gives a closer view of a small geometry. The axes stay fixed while dragging and refit on release. Both configurations use the same physical coordinates in Comparison.</p></section>
+<section class="reading-section" id="guide-parameter-definitions-and-units"><h3>Parameters and units</h3><p><var>N</var> is the total number of detected photons across the <var>K</var> exposures, including signal and background. <var>L</var> is the nominal TCP diameter in nm. Changing it scales the probe coordinates about the origin. The actual span of an edited pattern can differ from <var>L</var>.</p><p><var>w</var> sets the size of the full doughnut. The diameter through its ring of maximum intensity is <var>w</var>/√ln 2. A relative gain <var>g</var><sub>i</sub> multiplies the signal at exposure <var>i</var>. The constant background <var>b</var> adds the same amount to each exposure in units of the full profile’s peak intensity.</p><p>Coordinates, ellipse semiaxes and standard-deviation bounds are in nm. Probability gradients are in nm<sup>−1</sup>, Fisher information in nm<sup>−2</sup> and covariance in nm<sup>2</sup>. Ellipse magnification affects only how large the contours appear on screen.</p></section>
+<section class="reading-section" id="guide-optical-and-conditional-photon-model"><h3>Optical profile and photon allocation</h3><p>The emitter stays at one position during the <var>K</var> sequential exposures. The model assumes unsaturated excitation, known minima, known gains and equal known background. Each exposure has its own Poisson count before conditioning. Given their total <var>N</var>, the count vector is multinomial. The probability of an exposure is its expected signal plus background divided by the sum over all exposures.</p><p>Multiplying every exposure mean by the same factor leaves those fractions unchanged. The full radial profile has unit peak intensity. Close to a minimum its quadratic approximation drops the exponential envelope. This is accurate when <var>αd</var><sup>2</sup> ≪ 1, with <var>α</var> = 4 ln 2 / <var>w</var><sup>2</sup> and <var>d</var> the distance to that minimum. Farther away, the full profile turns over while the quadratic profile keeps growing.</p><aside class="reader-cta" data-reader-cta><h3>From intensity to probability</h3><p>Follow the full excitation profile and its quadratic approximation through the probability equations.</p><a class="cta-action" href="SCIENCE_WALKTHROUGH.html#science-model">Open the science guide</a></aside></section>
+<section class="reading-section" id="guide-background-modes-and-sbr-derivatives"><h3>Fixed background and nominal SBR</h3><p>Let <var>A</var>(<b>r</b>) = Σ<sub>i</sub> <var>g</var><sub>i</sub><var>I</var><sub>i</sub>(<b>r</b>) be the total signal across the TCP. With <strong>fixed background</strong>, the local ratio is SBR(<b>r</b>) = <var>A</var>(<b>r</b>)/(<var>Kb</var>). Moving the emitter changes the numerator.</p><p><strong>Fixed nominal SBR at origin</strong> sets <var>b</var> = <var>A</var>(<b>0</b>)/(<var>K</var> SBR<sub>0</sub>). Changing the pattern, gains or optics can therefore change the calibrated background. Moving the emitter leaves it fixed. Position derivatives use this same <var>b</var> throughout a map. At zero background, positive total signal gives infinite SBR. If all exposure means vanish, the allocation probabilities are undefined.</p></section>
+<section class="reading-section" id="guide-crb-interpretation-and-directional-isotropy"><h3>Interpret the covariance ellipse</h3><p>At a regular position, <var>C</var> = <var>F</var><sup>−1</sup> bounds the covariance of a locally unbiased estimator. The square roots of its two eigenvalues are the ellipse semiaxes. The longer axis points along the least precise direction. The displayed mean CRB is their root-mean-square length, σ̃ = √[tr(<var>C</var>)/2].</p><p>Isotropy is σ<sub>minor</sub>/σ<sub>major</sub>. A value close to 1 gives a nearly circular ellipse with little directional preference. A radius-1 ellipse would enclose about 39.3% of a bivariate Gaussian population with covariance <var>C</var>. For a fixed pattern and background, four times as many photons halve both semiaxes.</p></section>
+<section class="reading-section" id="guide-exact-zeros-rank-and-rejected-inversions"><h3>Read model warnings</h3><p>At an excitation minimum with zero background, one exposure can have exactly zero probability. Its score term has the form 0/0. The map masks the ordinary bound there. When the positive-probability terms are invertible, the inspector also shows the convention obtained by omitting the zero term. This permits comparison with the published central formula. Approaching the same point from a direction can give a different limit.</p><p>The inverse requires λ<sub>min</sub> &gt; 10<sup>−10</sup> λ<sub>max</sub> &gt; 0. Intensity underflow and a completely stationary full-doughnut configuration also suppress the ordinary bound. The mask has its own legend key and a hatch in color-blind mode. <strong>Model status</strong> explains the selected point. <strong>Calculations</strong> reports progress.</p><p>With collinear minima, rank can drop on the symmetry axis. Off that axis, two local directions can be measurable even though mirror positions have the same photon fractions. If all minima coincide and the background is zero, their fractions are constant wherever defined. With equal gains this also holds for a shared positive background. With unequal gains and positive background, radial intensity changes can carry one direction of information, which still leaves the two-dimensional bound unavailable.</p></section>
+<section class="reading-section" id="guide-photon-count-and-precision"><h3>Photon-count example</h3><p>Choose <strong>100-photon field</strong> and select (9, −8) nm. The mean CRB is 3.4623 nm. Change <strong>Total photons N</strong> from 100 to 400 at the same geometry and background. The mean CRB becomes 1.7311 nm. Both semiaxes halve because Fisher information is proportional to <var>N</var>. Their directions and ratio stay fixed. In Explore, increase the photon count fourfold at a fixed geometry to see each standard-deviation bound halve.</p></section>
+<section class="reading-section" id="guide-geometry-editing-and-linked-comparisons"><h3>Edit and link two TCPs</h3><p>In <strong>Advanced</strong>, open <strong>TCP editor · exact geometry &amp; gains</strong>. Select a spot to enter its coordinates in nm or change its relative gain. <strong>Snap to L/2</strong> constrains a moved spot to the nominal circle. <strong>Add new</strong> creates a unit-gain spot on that circle. <strong>Remove selected</strong> removes the chosen spot. A TCP supports 2–16 exposures sharing the same total <var>N</var>.</p><p><strong>Reset TCP</strong> restores the active configuration’s last predefined shape at its current diameter with unit gains. <strong>Origin</strong> moves the active emitter to (0, 0) nm. <strong>Undo</strong> and <strong>Redo</strong> recall model edits. One drag counts as one edit.</p><p>In <strong>Comparison</strong>, choose A or B before editing. <strong>Copy A → B</strong> gives B a copy of A’s model. <strong>Link emitter positions</strong> uses A’s emitter for both. <strong>Link N, optics and background</strong> copies the active configuration’s acquisition settings to its partner. The diameters, probe positions and gains can still be edited independently.</p></section>
+<section class="reading-section" id="guide-difference-and-ratio-interpretation"><h3>Compare spatial precision</h3><p>The difference map evaluates Δσ̃ = σ̃<sub>B</sub> − σ̃<sub>A</sub> at the same position in both patterns. Negative values favor B and positive values favor A. The ratio map uses σ̃<sub>B</sub>/σ̃<sub>A</sub>. A ratio of 0.5 means B has half the bound of A. Color encodes log<sub>2</sub> of the ratio, and the colorbar labels show the ratios themselves.</p><p>Locked field ranges are 0–30 nm for mean CRB, 0–1 for isotropy, 0–8 for log<sub>10</sub> condition and 0–1 for normalized CRB. Adaptive shared scaling uses the pooled 95th percentile. Independent scaling uses each pattern’s own 95th percentile, so the same color can denote different values. The inspector gives the numerical value even when the color saturates.</p></section>
+<section class="reading-section" id="guide-finite-n-quick-workflow"><h3>Run a finite-photon experiment</h3><p>Open <strong>Finite-N Monte Carlo</strong>. Above Experimental settings, choose 20–5,000 trials, an integer seed and the half-width of the square MLE search in nm. The defaults are 200 trials, seed 20170110 and a 90 nm half-width. Select <strong>Run simulation</strong>. Calculations shows how many trials have finished out of the number requested. Each trial allocates the same <var>N</var> photons using the probabilities at the selected true emitter.</p><p>Open <strong>Monte Carlo legend and display options</strong> beneath MC. Its nine buttons control the estimate markers, competing maxima, true position, empirical mean, two covariance contours, coordinate grid, field of local covariance bounds and TCP geometry. These display changes reuse the calculated sample. Run a new simulation after changing the emitter, photon budget, geometry or background.</p></section>
+<section class="reading-section" id="guide-numerical-mle-algorithm-and-limitations"><h3>Interpreting the finite-photon fit</h3><p>For counts <var>n</var><sub>i</sub>, the estimator maximizes Σ<sub>i</sub> <var>n</var><sub>i</sub> log <var>p</var><sub>i</sub>(<b>r</b>) on the square [−<var>d</var>, <var>d</var>]<sup>2</sup>. An exposure with zero counts contributes zero. A positive count with zero predicted probability rules out the candidate. On a 31 × 31 starting grid, the algorithm selects up to eight separated candidates and refines each with an eight-neighbor pattern search. The target step is 0.001 nm and the limit is 600 iterations.</p><p>An estimate within 0.01 nm of a search edge receives a boundary flag. Fits more than 0.1 nm apart count as competing maxima if their negative log likelihoods differ by at most 10<sup>−8</sup> max(1, <var>N</var>). The tie rule chooses the smallest <var>x</var> and then the smallest <var>y</var>. Additional maxima can lie between starting points. Zooming the display leaves the search square fixed.</p></section>
+<section class="reading-section" id="guide-empirical-covariance-mse-and-monte-carlo-uncertainty"><h3>Read the finite-photon statistics</h3><p>Bias is the vector from the true emitter to the mean fitted position. For <var>T</var> converged fits, form the covariance about that mean using divisor <var>T</var>. With that convention, MSE = Cov + <b>b</b><b>b</b><sup>T</sup>, where <b>b</b> is the bias vector. Mean variance and mean squared error are half the traces of Cov and MSE respectively, in nm<sup>2</sup>. The RMS error per coordinate is √[tr(MSE)/2], in nm.</p><p>Converged boundary fits and fits with competing maxima enter these moments. Failed fits appear in a separate count. The app also reports covariance with divisor <var>T</var> − 1 for coordinate standard errors. Percentile intervals use 200 bootstrap resamples of converged positions. Event rates use Wilson intervals, so zero observed failures can still have a positive upper limit.</p></section>
+<section class="reading-section" id="guide-stationary-ring-numerical-warning"><h3>Recognize the stationary ring</h3><p>For a full doughnut the radial slope contains the factor 1 − <var>αd</var><sup>2</sup>. At the ring maximum this factor is zero. In a symmetric TCP with the emitter at the origin, setting <var>L</var> = <var>w</var>/√ln 2 puts every peripheral exposure at its peak. A center exposure also has zero gradient. The photon fractions then have no first-order sensitivity to position. At <var>w</var> = 360 nm this occurs at approximately 432.4 nm diameter.</p><p>The numerical test recognizes each beam center exactly and each ring maximum when |1 − <var>αd</var><sup>2</sup>| ≤ 8ε max(1, <var>αd</var><sup>2</sup>), where ε is double-precision machine epsilon. If every exposure is stationary, the app suppresses inversion of the residual roundoff terms. The derivatives and Fisher matrix remain available in the inspector.</p></section>
+<section class="reading-section" id="guide-appearance-and-display"><h3>Display, layers and keyboard controls</h3><p><strong>Panel appearance</strong> controls the field palette, marker and text sizes, ellipse spacing, line width and fill. In <strong>Finite-N Monte Carlo</strong>, open <strong>Monte Carlo colors</strong> to choose colors for the points, markers and bounds. <strong>Monte Carlo marks &amp; lines</strong> sets the estimate size and contour widths. Changes redraw the current sample and carry through to the exported figure. Read the legend for the actual spacing and ellipse magnification. Numbered probes and solid or dashed comparison profiles help identify layers. Dark mode and Color-blind mode also apply to the figure preview.</p><p>On an interactive map the crosshair changes to a hand over a draggable target. Use exact coordinates in Advanced for overlapping handles. Hover over a field, result name or value for 1.05 seconds to open its tooltip, or move keyboard focus to it. With a main tab focused, use arrow keys to change tabs and Home or End to reach the first or last. <strong>Science</strong> indexes the equations, <strong>Experiments</strong> pairs changes with expected observations, and <strong>Help</strong> explains controls, warnings and saved runs.</p></section>
+<section class="reading-section" id="guide-responsiveness-and-numerical-methods"><h3>Reading a sampled field</h3><p>During a geometry edit, <strong>Preview</strong> draws 31 × 31 positions. After motion stops, <strong>Refining</strong> draws 101 × 101 and evaluates the final 301 × 301 field. <strong>Complete</strong> marks 90,601 sampled positions per field. A newer edit supersedes the pending field. The color map represents this spatial sampling. The inspector evaluates the emitter at its exact coordinates, including between grid points. Exports use the final field.</p></section>
+<section class="reading-section" id="guide-reproduce-an-exported-figure"><h3>Save a figure and its measurements</h3><p>In <strong>Export</strong>, choose the panels, arrangement, physical width and PNG resolution. Check lettering and spacing in the preview. Tight layout and a transparent background are available. <strong>Presentation figure</strong> uses a 16:9 frame and omits legends and embedded experiment metadata from the artwork. Its caption, parameters and metadata are available beside the preview. SVG keeps vector text and curves. Use <strong>Panels · ZIP</strong> under <strong>Save all panels individually</strong> for one ZIP with SVGs, PNGs or both.</p>
+<p><strong>Figure caption</strong> identifies the panels. <strong>Model parameters</strong> records the calculation settings, with a table of values and units. <strong>Metadata</strong> contains the figure record. Each has copy and save controls. <strong>Save data</strong> includes panel tables, metadata and a snapshot. <strong>Snapshot JSON</strong> stores both configurations, probe coordinates and gains, figure settings and the simulation seed. <strong>Load from JSON</strong> restores the settings and reproduces completed simulations from their seed.</p></section>
+<section class="reading-section" id="guide-reproduce-finite-photon-figures-and-sensitivity-sweep"><h3>Reproduce a comparison</h3><p>Open <a href="../interactive/MINFLUX_TCP_geometry_explorer.html#comparison">Comparison</a>, copy configuration A to B and change the diameter in B. The paired maps show how the precision changes across the same coordinates. In <a href="../interactive/MINFLUX_TCP_geometry_explorer.html#monte-carlo">Finite-N Monte Carlo</a>, run the same geometry at two photon budgets and compare the fitted cloud with its local bound.</p><aside class="reader-cta" data-reader-cta><h3>Save the comparison</h3><p>Export the figure and its model parameters together to record the geometry, photon budget and display settings.</p><a class="cta-action" href="../interactive/MINFLUX_TCP_geometry_explorer.html#export">Open figure export</a></aside></section>
+<section class="reading-section" id="guide-limitations-and-troubleshooting"><h3>Model scope and limits</h3><p>The calculation fixes the detected count and assumes a stationary emitter, known excitation profiles and gains, and a known equal background per exposure. Motion, bleaching, saturation, dipole orientation, aberrations and uncertainty in brightness or background would need additional parameters or another observation model. A finite local bound can coexist with a second indistinguishable position or a failed numerical fit.</p><p>When the bound is unavailable, read <strong>Model status</strong> and inspect the gradients and rank. Use exact coordinate fields if the emitter overlaps a minimum. Widen the view for off-screen marks, or reduce ellipse magnification if the contours cover neighboring features.</p></section>
+<section class="reading-section" id="guide-sources-and-provenance"><h3>Scientific reference</h3><p>Balzarotti et al. describe the MINFLUX experiment in <em>Science</em> 355, 606–612 (2017). The supplementary material develops the conditional photon-count model and its precision bound. <a href="https://doi.org/10.1126/science.aak9913">Published article</a> · <a href="https://arxiv.org/pdf/1611.03401">Preprint and supplement</a>.</p><aside class="reader-cta" data-reader-cta><h3>Follow the full derivation</h3><p>Trace the excitation profile through the Fisher matrix to the covariance bound and finite-photon estimates.</p><a class="cta-action" href="SCIENCE_WALKTHROUGH.html">Open the science guide</a></aside></section>
+<section id="licenses" class="reading-section"><h2>Licenses</h2><p>The project’s first-party material is distributed under the <a href="../assets/licenses/LICENSE">Apache License 2.0</a>. The offline pages bundle their resources locally. Each third-party component in the table carries the terms in its accompanying notice.</p>
+<table><thead><tr><th scope="col">Component</th><th scope="col">Version or source</th><th scope="col">Distribution and notice</th></tr></thead><tbody><tr><td>JSZip</td><td>3.10.1</td><td>Browser ZIP export uses the MIT option. <a href="../assets/licenses/JSZIP_LICENSE.md">Original dual license</a> and <a href="../assets/licenses/JSZip-components.txt">included component notices</a>.</td></tr><tr><td>pako, lie, immediate, setimmediate</td><td>1.0.5, 3.3.0, 3.0.6, 1.0.5</td><td>Included in JSZip. See <a href="../assets/licenses/JSZip-components.txt">MIT and zlib notices</a>, including the Browserify and UMD wrapper notices.</td></tr><tr><td>KaTeX</td><td>0.16.22</td><td>The project includes KaTeX typeset markup and styles. <a href="../assets/licenses/KATEX_LICENSE.txt">KaTeX MIT license</a>.</td></tr><tr><td>KaTeX math fonts</td><td>Internal version 1.1</td><td>The supplied math stylesheet embeds these fonts. <a href="../assets/licenses/KaTeX-fonts-OFL.txt">SIL Open Font License 1.1 and reserved font names</a>.</td></tr><tr><td>DejaVu Sans, Serif and Sans Mono, regular and bold</td><td>2.37</td><td>The supplied WOFF fonts and exported SVG stylesheet use these faces. <a href="../assets/licenses/DejaVu.txt">Bitstream Vera, Arev and DejaVu terms</a> and <a href="../assets/licenses/DEJAVU_LICENSE.txt">supplied distribution notice</a>.</td></tr><tr><td>Viridis and Magma</td><td>BIDS colormap project</td><td>Compact approximations in the interactive palette and Matplotlib’s Viridis in the example figures. The source tables are CC0. <a href="https://github.com/BIDS/colormap/blob/master/colormaps.py">BIDS colormaps</a>.</td></tr><tr><td>Cividis</td><td>Nuñez, Anderton and Renslow (2018)</td><td>The explorer offers a Cividis-inspired sequential palette. <a href="https://doi.org/10.1371/journal.pone.0199239">Scientific reference</a>.</td></tr><tr><td>Mulberry32</td><td>Tommy Ettinger (2017), CC0</td><td>Seeded trial and bootstrap sampling. <a href="https://gist.github.com/tommyettinger/46a874533244883189143505d203312c">Original algorithm</a>.</td></tr></tbody></table>
+<p>The figures and icons use model evaluations, seeded simulations and vector primitives. The distribution supplies its own figure compositions and cites Balzarotti et al. for the scientific model.</p></section>
+</article></div>
+<script>try { document.body.classList.toggle('dark', JSON.parse(localStorage.getItem('minflux-crb-theme'))?.theme === 'dark'); } catch {}</script>
+</body>
+</html>

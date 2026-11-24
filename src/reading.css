@@ -1,0 +1,213 @@
+/* Shared by Help, Experiments and Science. The toolbar and article use the same outer edges. */
+.reading-pane {
+  --reading-surface: #f5f8fa;
+  --reading-accent: var(--brand);
+  --reading-control-line: #8b9da7;
+  --reading-scroll-margin: 128px;
+  width: 100%;
+  max-width: 1000px;
+  min-width: 0;
+  margin: 30px auto 28px;
+  font-family: system-ui, sans-serif;
+}
+body.dark .reading-pane {
+  --reading-surface: #1b2e3c;
+  --reading-control-line: #718695;
+}
+body.colorblind .reading-pane { --reading-accent: #145a86; }
+body.dark.colorblind .reading-pane { --reading-accent: #99cfff; }
+
+.reading-search {
+  position: sticky;
+  top: 12px;
+  z-index: 30;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 9px 12px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-color: color-mix(in srgb, var(--reading-accent) 24%, var(--line));
+  border-radius: 9px;
+  background: var(--surface);
+  box-shadow: 0 3px 9px #172b400a;
+}
+.reading-search > label {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+}
+.reading-pane .reading-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--reading-control-line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 14px/1.55 system-ui, sans-serif;
+}
+.search-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.reading-pane .search-actions button {
+  padding: 3px 10px;
+  border: 1px solid var(--reading-control-line);
+  border-radius: 5px;
+  background: var(--reading-surface);
+  color: var(--ink);
+  font: 400 12px/1.55 system-ui, sans-serif;
+}
+.search-actions [role="status"] {
+  margin-left: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.reading-pane :is(button:not(:disabled), .guide-callout a):hover { border-color: var(--reading-accent); }
+.reading-article {
+  min-width: 0;
+  margin: 0;
+  padding: 28px 34px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.75;
+}
+.reading-article h2 { margin: 0 0 18px; font-size: 25px; line-height: 1.3; }
+.reading-article h3 { margin: 30px 0 12px; font-size: 19px; }
+.reading-article :is(p, li) {
+  color: inherit;
+  font: inherit;
+  text-align: justify;
+  hyphens: auto;
+}
+.reading-article p { margin: 12px 0; }
+.reading-article li { margin: 10px 0; padding-left: 5px; }
+.reading-article a { color: var(--reading-accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.reading-article code { font-size: .87em; overflow-wrap: anywhere; }
+.reading-article pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--reading-surface);
+  color: var(--ink);
+  font: 12px/1.6 "DejaVu Sans Mono", monospace;
+  text-align: start;
+  white-space: pre;
+}
+.reading-article pre code { font: inherit; }
+.reading-article :is([id], h3, mark) { scroll-margin-top: var(--reading-scroll-margin); }
+.reading-article mark { background: #fff0ab; color: #172b40; }
+.reading-article mark.current-match { background: #ffc55c; outline: 2px solid var(--ink); }
+
+.guide-callout {
+  margin: 22px 0;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--reading-accent);
+  border-radius: 8px;
+  background: var(--reading-surface);
+}
+.guide-callout h3 { margin: 0 0 8px; font-size: 17px; }
+.guide-callout p { margin: 0 0 12px; font-size: 13px; }
+.guide-callout a {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.reading-contents {
+  margin: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--reading-surface);
+}
+.reading-contents > summary { padding: 10px 11px; font: 650 16px/1.75 system-ui, sans-serif; cursor: pointer; }
+.science-toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+  gap: 6px 18px;
+  padding: 0 14px 14px;
+  font-size: 12px;
+}
+.science-step { padding: 12px 0 25px; border-bottom: 1px solid var(--line); }
+.science-step:last-child { border-bottom: 0; padding-bottom: 0; }
+#science-source p:first-of-type {
+  padding-inline-start: 12px;
+  border-inline-start: 2px solid var(--reading-accent);
+  font-size: 12px;
+}
+
+/* Only the formula scrolls. The equation number and LaTeX disclosure stay in view. */
+.equation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 36px;
+  align-items: center;
+  column-gap: 12px;
+  margin: 24px 0;
+  padding: 8px 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--reading-surface);
+}
+.equation > .katex-display {
+  grid-area: 1 / 1;
+  min-width: 0;
+  margin: 0;
+  padding: 14px 0;
+  overflow-x: auto;
+}
+.equation .katex-display > .katex { min-width: 100%; width: max-content; font-size: 1.05em; }
+.equation .katex-html > .tag { display: none; }
+.equation > .formula-match { background: #fff0ab; color: #172b40; }
+.equation > .formula-match.current-match { background: #ffc55c; outline: 2px solid var(--ink); outline-offset: -2px; }
+.equation a.equation-number {
+  grid-area: 1 / 2;
+  display: grid;
+  align-items: center;
+  min-height: 70px;
+  color: var(--muted);
+  text-align: right;
+  font-size: 14px;
+  text-decoration: none;
+}
+.equation details { grid-column: 1 / -1; min-width: 0; }
+.equation summary { padding: 6px 0 12px; color: var(--muted); font: 11px/1.5 system-ui, sans-serif; cursor: pointer; }
+.equation details code {
+  display: block;
+  padding: 0 0 14px;
+  color: var(--muted);
+  font: 11px/1.7 ui-monospace, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .reading-pane { --reading-scroll-margin: 158px; margin-top: 20px; }
+  .reading-search { top: 6px; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .reading-article { padding: 22px 20px; font-size: 15px; }
+  .reading-article h2 { font-size: 23px; }
+  .reading-article :is(p, li) { text-align: start; hyphens: manual; }
+}
+@media (max-width: 460px) {
+  .equation { grid-template-columns: minmax(0, 1fr) 27px; gap: 0 5px; padding: 6px 10px 0; }
+  .equation a.equation-number { font-size: 12px; }
+}
+@media print {
+  .reading-search { display: none; }
+  .reading-pane { max-width: none; margin: 0; }
+  .reading-article { padding: 0; border: 0; }
+}

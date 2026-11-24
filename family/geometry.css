@@ -1,0 +1,162 @@
+/* Geometry-specific bindings for the existing masthead, reading pages and native charts. */
+html[data-app="geometry"] .geometry-brand-link,
+html[data-app="geometry"] .geometry-doc-inner > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+html[data-app="geometry"] .geometry-doc-head {
+  border-bottom: 1px solid var(--mf-line, #cbdadf);
+  background: var(--mf-surface, var(--surface, #fff));
+}
+
+html[data-app="geometry"] .geometry-doc-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1.4rem;
+  max-width: 76rem;
+  margin: auto;
+  padding: .7rem clamp(1rem, 3vw, 2.5rem);
+  font: 700 1.04rem/1.25 system-ui, sans-serif;
+}
+
+html[data-app="geometry"] .family-theme-controls {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-inline-start: auto;
+  gap: .3rem .8rem;
+}
+
+html[data-app="geometry"] .geometry-doc-inner a:focus-visible,
+html[data-app="geometry"] .geometry-brand-link:focus-visible {
+  outline: 3px solid var(--mf-focus, var(--brand, #116b88));
+  outline-offset: 2px;
+}
+
+/* In index.html the native CSS reads these root classes for the actual SVGs. */
+html[data-app="geometry"][data-view="home"] .brand {
+  flex-wrap: wrap;
+}
+html[data-app="geometry"][data-view="home"] .panel-link p {
+  text-align: start;
+  hyphens: manual;
+}
+html[data-app="geometry"][data-view="docs"] body {
+  margin: 0;
+  background: var(--mf-page, var(--bg, #edf3f5));
+  color: var(--mf-ink, var(--ink, #172c3b));
+  font-family: system-ui, sans-serif;
+}
+html[data-app="geometry"][data-view="docs"][data-family-dark="true"] .geometry-doc-head {
+  background: var(--mf-surface, #152b38);
+}
+html[data-app="geometry"][data-view="docs"] .geometry-readable {
+  box-sizing: border-box;
+  max-width: 56rem;
+  margin: 1.25rem auto 2rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+html[data-app="geometry"][data-view="docs"] .geometry-doc-search {
+  margin-block: 1rem;
+}
+html[data-app="geometry"] .equation,
+html[data-app="geometry"] .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+}
+@media (max-width: 720px) {
+  html[data-app="geometry"] .family-theme-controls {
+    justify-content: flex-start;
+    margin-inline-start: 0;
+  }
+  html[data-app="geometry"][data-view="home"] .geometry-brand-link { flex-basis: 100%; }
+  html[data-app="geometry"][data-view="docs"] .geometry-readable { margin: .5rem; }
+}
+
+html[data-app="geometry"] #simulationStatus:empty { display: none; }
+@media (max-width: 32rem) {
+  /* The app has an extra outer gutter. Give a narrow equation number its
+     intrinsic width and reclaim inner padding for the mathematical content. */
+  #sciencePane [data-doc-content] [data-reader-equation] { padding-inline: .375rem; }
+  #sciencePane [data-doc-content] [data-reader-row] {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    column-gap: .125rem;
+  }
+}
+html[data-app="geometry"] #warningCard [data-icon-level] { display: none; }
+html[data-app="geometry"] #warningCard [data-status-part][data-level="ok"] [data-icon-level="ok"],
+html[data-app="geometry"] #warningCard [data-status-part][data-level="pending"] [data-icon-level="pending"],
+html[data-app="geometry"] #warningCard [data-status-part][data-level="warning"] [data-icon-level="warning"],
+html[data-app="geometry"] #warningCard [data-status-part][data-level="error"] [data-icon-level="error"] { display: inline; }
+html[data-app="geometry"] #warningCard [hidden] { display: none; }
+html[data-app="geometry"] #warningMore { padding: 0; background: transparent; margin: 4px 0 0; border: 0; }
+html[data-app="geometry"] #warningMore summary {
+  min-height: 0; padding: 0; background: transparent; border: 0; font-size: .78rem;
+}
+html[data-app="geometry"] #warningRemainder p { font-size: .78rem; margin: .35rem 0 0; }
+
+/* The simulation controls occupy their own card above the acquisition settings. */
+#controlDock > #simulationControls,
+#controlDock:has(> #simulationControls:not([hidden])) > .sidebar-tools {
+  margin: 0 0 10px;
+}
+#simulationControls > .disclosure-body {
+  margin: .45rem 0 0;
+  padding: .55rem 0 0;
+}
+#simulationControls .simulation-settings {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: .55rem .375rem;
+  padding: 0;
+}
+#simulationControls .simulation-settings > :not(.run-variable),
+#simulationControls .run-domain {
+  grid-column: 1 / -1;
+}
+#simulationControls .run-variable {
+  display: grid;
+  gap: .25rem;
+  min-width: 0;
+}
+#simulationControls .run-variable label,
+#simulationControls .run-variable input {
+  margin: 0;
+}
+#simulationControls .run-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: .375rem;
+}
+#simulationControls .run-actions button {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+#simulationJSON { grid-column: 1 / -1; }
+#simulationControls .additional-information { margin: 0; }
+
+
+
+/* Each workspace exposes the appearance controls for its visible panels. */
+body.monte-carlo #appearance [data-ellipse-appearance],
+body:not(.monte-carlo) #appearance [data-mc-appearance] {
+  display: none;
+}
+#appearanceMCColors .mc-color-grid > label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-width: 0;
+}
+#mcAutoColors { margin-top: .5rem; }

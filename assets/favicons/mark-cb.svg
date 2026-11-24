@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="crb-emblem-title">
+  <title id="crb-emblem-title">Triangular MINFLUX TCP Geometry mark</title>
+  <defs>
+    <linearGradient id="crb-emblem-field" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#00224E"/><stop offset=".53" stop-color="#253D66"/><stop offset="1" stop-color="#48556D"/>
+    </linearGradient>
+    <linearGradient id="crb-emblem-rim" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#C0AC61"/><stop offset=".58" stop-color="#E9CE45"/><stop offset="1" stop-color="#FEE838"/>
+    </linearGradient>
+    <linearGradient id="crb-emblem-well" x2="1" y2="1">
+      <stop stop-color="#062752"/><stop offset="1" stop-color="#31456D"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#crb-emblem-field)" stroke="#00224E" stroke-width="1.5"/>
+  <path d="M22 14.7C34.4 8.8 50.7 18.1 52 32c-.9 13.8-16.9 23.1-30 17.3C11.2 41.5 11.2 22.4 22 14.7Z" fill="#132F5D" stroke="url(#crb-emblem-rim)" stroke-width="4.7"/>
+  <path d="m22 14.7 30 17.3-30 17.3Z" stroke="#63B4ED" stroke-width="1.8" stroke-linejoin="round" fill="url(#crb-emblem-well)"/>
+  <g fill="#F0F5F5" stroke="#00224E" stroke-width="2.4">
+    <circle cx="22" cy="14.7" r="4.5"/><circle cx="52" cy="32" r="4.5"/><circle cx="22" cy="49.3" r="4.5"/>
+  </g>
+</svg>

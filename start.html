@@ -1,0 +1,63 @@
+<!doctype html>
+<html data-doc-style="field-notes" lang="en" data-app="geometry" data-view="home">
+<head><script src="family/scientific-palette.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MINFLUX TCP Geometry Explorer · Overview</title>
+  <meta name="description" content="Explore how MINFLUX excitation geometry and photon counts determine localization precision.">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicons/mark.svg" data-family-emblem="assets/favicons/mark">
+  <script>try { const pref=JSON.parse(localStorage.getItem("minflux-crb-theme")); document.documentElement.dataset.familyDark=String(pref?.theme==="dark"); document.documentElement.dataset.familyCb=String(pref?.colorBlind===true); } catch {}</script>
+  <link rel="stylesheet" href="src/landing.css">
+<link rel="stylesheet" href="family/family.css">
+<link rel="stylesheet" href="family/geometry.css">
+<script src="family/appearance.js"></script>
+
+<link rel="stylesheet" href="family/field-notes.css">
+<link rel="stylesheet" href="family/interface.css">
+<link rel="stylesheet" href="family/appearance-switches.css">
+<script defer src="family/reader.js"></script>
+<link rel="stylesheet" href="family/field-help.css">
+<script defer src="family/input-tips.js"></script>
+<script defer src="family/interface.js"></script>
+<script defer src="family/field-help.js"></script>
+</head>
+<body>
+  <header data-mast-shell class="brand-header" data-family-header><div data-mast-row class="brand" data-family-brand><a data-mast-brand class="geometry-brand-link" href="start.html" aria-label="MINFLUX TCP Geometry Explorer home"><img class="app-icon" data-family-emblem src="assets/favicons/mark.svg" alt="" width="42" height="42"><div><span class="family">MINFLUX EXPLORER</span><h1>MINFLUX TCP Geometry Explorer</h1></div></a><div class="appearance-controls" data-family-themes role="group" aria-label="Appearance">
+  <span class="version-block" data-mast-version><span class="project-name">MINFLUX / TCP GEOMETRY EXPLORER</span><span class="header-note">v0.1.1</span></span>
+  <label><span>Dark mode</span><input type="checkbox" role="switch" data-family-toggle="dark"><span aria-hidden="true"></span></label>
+  <label><span>Color-blind mode</span><input type="checkbox" role="switch" data-family-toggle="cb"><span aria-hidden="true"></span></label>
+</div></div></header>
+  <main>
+    <section class="intro" data-family-hero aria-labelledby="intro-heading">
+      <h2 id="intro-heading">How precisely can you localize an emitter?</h2>
+      <p>Move an emitter among the excitation minima. See how geometry and photon count shape the local precision bound, then compare it with repeated position estimates.</p>
+      <div class="actions" data-family-actions><a class="button primary" href="interactive/MINFLUX_TCP_geometry_explorer.html">Open explorer</a><a class="button" href="interactive/MINFLUX_TCP_geometry_explorer.html#experiments">Try an experiment</a></div>
+    </section>
+    <div class="cards" data-family-cards>
+      <a class="panel-link" data-family-card href="interactive/MINFLUX_TCP_geometry_explorer.html#explore" aria-label="Explore TCP geometry">
+        <h3><span class="letter" data-family-letter aria-hidden="true">A</span>Explore TCP geometry</h3>
+        <img class="landing-science-plot" data-landing-art="landing-geometry" width="320" height="250" src="assets/landing/landing-geometry-light-standard.svg" alt="Numbered circles show four excitation minima on the local mean CRB map. The dashed circle has a 100 nm diameter. The cross shows the emitter at (9, −8) nm. Gray marks an undefined ordinary CRB.">
+
+        <p>The Cramér–Rao bound describes how localization precision varies with emitter position, excitation geometry, and photon count.</p>
+      </a>
+      <a class="panel-link" data-family-card href="interactive/MINFLUX_TCP_geometry_explorer.html#comparison" aria-label="Compare TCP geometries">
+        <h3><span class="letter" data-family-letter aria-hidden="true">B</span>Compare TCP geometries</h3>
+        <img class="landing-science-plot" data-landing-art="landing-information" width="320" height="250" src="assets/landing/landing-information-light-standard.svg" alt="Left, a three-exposure triangle. Right, a six-exposure hexagon. White circles mark the excitation minima and the cross marks the emitter. Both maps span −64 to +64 nm along each physical axis, share the same 0 to 30 nm color scale and use 100 photons in total.">
+
+        <p>Side-by-side maps show where one TCP geometry gives a tighter localization bound than another and by how much.</p>
+      </a>
+      <a class="panel-link" data-family-card href="interactive/MINFLUX_TCP_geometry_explorer.html#monte-carlo" aria-label="Inspect position estimates">
+        <h3><span class="letter" data-family-letter aria-hidden="true">C</span>Inspect position estimates</h3>
+        <img class="landing-science-plot" data-landing-art="landing-localization" width="320" height="250" src="assets/landing/landing-localization-light-standard.svg" alt="144 maximum-likelihood fits, each from 100 detected photons distributed among five custom excitation positions. The cross marks the true position. The solid sample ellipse is centered at the sample mean, and the dashed CRB ellipse at the true position. Each ellipse uses one principal standard deviation along its axes.">
+
+        <p>Simulations at a fixed photon count estimate localization bias and compare the spread of fitted positions with the local Cramér–Rao bound.</p>
+      </a>
+    </div>
+    <section class="assumptions" data-family-assumptions aria-label="Model assumptions"><p><strong>Model assumptions.</strong> The examples use a stationary emitter, known excitation profiles and background, and a total of 100 detected photons shared across each TCP’s exposures.</p><a class="button" href="interactive/MINFLUX_TCP_geometry_explorer.html#science">Read the Science</a></section>
+    <nav data-family-resources aria-label="Reference material"><a href="docs/USER_GUIDE.html">Offline guide</a><a href="docs/SCIENCE_WALKTHROUGH.html">Scientific walkthrough</a>
+        <a href="docs/USER_GUIDE.html#licenses">Licenses</a>
+      </nav>
+  </main>
+<script src="src/landing.js"></script>
+</body>
+</html>

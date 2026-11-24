@@ -1,0 +1,21 @@
+.export-controls .geometry-labels {display:grid;gap:.4rem}
+.export-controls .geometry-labels label {display:flex;align-items:center;gap:.45rem;margin:0;min-height:24px}
+.export-controls .geometry-labels input {margin:0;accent-color:var(--mf-accent,#086e69)}
+.export-controls .geometry-export-details {margin:.7rem 0;padding:.65rem 0;border-block-start:1px solid var(--border,#cbd7db)}
+.geometry-export-details summary {font-weight:650;cursor:pointer}
+.export-controls .geometry-export-details .geometry-panel-files {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.35rem;align-items:end}
+.geometry-panel-files label {min-width:0}
+.export-controls .geometry-panel-files button,.export-controls .geometry-panel-files select {width:100%;min-width:0;margin:0}
+.geometry-record {margin-block:1.05rem}
+.geometry-record h3 {margin:.3rem 0 .4rem}
+.geometry-record textarea {display:block;box-sizing:border-box;width:100%;min-width:0;resize:vertical}
+.geometry-record [data-record-actions] {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem;margin-top:.35rem}
+.geometry-record [data-record-actions] button {width:100%;margin:0}
+.geometry-parameter-view {margin-top:.55rem}
+.geometry-parameter-view summary {cursor:pointer}
+.geometry-parameter-view table {border-collapse:collapse;width:100%;margin:.5rem 0}
+.geometry-parameter-view th,.geometry-parameter-view td {padding:.35rem .5rem;text-align:left;border-bottom:1px solid var(--border,#cbd7db);overflow-wrap:anywhere}
+.geometry-parameter-view th {width:38%}
+.export-paper.geometry-alpha {background-color:var(--card-bg,#f4f7f7);background-image:repeating-conic-gradient(from 45deg,transparent 0 25%,#82909a27 0 50%);background-size:16px 16px}
+.export-stage p#exportDimensions {text-align:left}
+@media(max-width:340px){.export-controls .geometry-export-details .geometry-panel-files {grid-template-columns:minmax(0,1fr)}}
